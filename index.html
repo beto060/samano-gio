@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Samano & Gio  la pareja del año</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            color: #fff;
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            overflow-x: hidden;
+        }
+
+        /* Corazones de fondo */
+        .heart {
+            position: fixed;
+            top: -10px;
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.5);
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+            }
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 90px auto;
+            background: rgba(0, 0, 0, 0.45);
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffd6e8;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        .emphasis {
+            color: #ffb3d9;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Samano & Gio 💔</h1>
+
+        <p>
+            Esta no es una historia de amor perfecto.
+            Es una historia donde <span class="emphasis">Gio no quiere a Samano</span>,
+            o al menos no de la forma en que ella lo quiere a él.
+        </p>
+
+        <p>
+            Samano lo sabe. Sabe que Gio es distante, que a veces no responde,
+            que no promete nada… y aun así, <span class="emphasis">se aferra</span>.
+        </p>
+
+        <p>
+            a samano le encanta que gio de de por atras aunque a samano le duela Sabe
+            que a gio le gusta asi que se deja follar por el sin quejarse.
+        </p>
+
+        <p>
+            Samano le entrega a Gio <span class="emphasis">lo más preciado que tiene</span>:
+            el chiquito que es lo unico que tenia intacto
+        </p>
+
+        <p>
+            Mientras Gio sigue dandole sin descanso a samano, el no lo sabe pero poco a poco
+            se va cansando de el y ya esta penando si cambiarlo por yony.
+        </p>
+
+        <p>
+            Porque hay amores que no se viven para ganar,
+            sino para sentir… aunque rompan un poco el toto de samano 💔
+        </p>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 350);
+    </script>
+
+</body>
+</html>
